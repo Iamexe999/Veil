@@ -1,6 +1,6 @@
 # Veil | Anonymous governance lab
 
-Run a yes/no poll for 2–16 registered commitments. Voters prove eligibility on their own machines. The backend sees a choice and a one-use token without learning the secret, roster position or Merkle path from the proof. **Choices are public.** Use synthetic voters for this unaudited learning project.
+Run a yes/no poll for 2–16 registered commitments. Voters prove eligibility on their own machines. The backend sees a choice and a one-use token without learning the secret, roster position or Merkle path from the proof. **Choices are public.**
 
 ## Run the experiment
 
