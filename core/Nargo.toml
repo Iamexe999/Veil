@@ -1,0 +1,6 @@
+[package]
+name = "veil_core"
+type = "lib"
+authors = [""]
+
+[dependencies]

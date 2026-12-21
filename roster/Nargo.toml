@@ -1,0 +1,7 @@
+[package]
+name = "veil_roster"
+type = "bin"
+authors = [""]
+
+[dependencies]
+protocol = { path = "../core" }

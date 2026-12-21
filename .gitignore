@@ -1,0 +1,7 @@
+target/
+Prover.toml
+__pycache__/
+*.key
+*.db*
+*.ballot
+poll.json

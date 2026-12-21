@@ -1,0 +1,7 @@
+[package]
+name = "veil_hashes"
+type = "bin"
+authors = [""]
+
+[dependencies]
+protocol = { path = "../core" }
